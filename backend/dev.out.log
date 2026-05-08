@@ -1,0 +1,387 @@
+
+> hotel-mangement-system@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET / [32m200[0m 6.044 ms - 62[0m
+[0mPOST /api/auth/register [32m201[0m 241.933 ms - 293[0m
+[0mPOST /api/auth/register [32m201[0m 184.360 ms - 286[0m
+[0mGET /api/auth/me [32m200[0m 252.179 ms - 149[0m
+[0mGET /api/rooms [32m200[0m 579.334 ms - 2[0m
+[0mGET /api/rooms [36m304[0m 18.715 ms - -[0m
+[0mGET /api/bookings [32m200[0m 745.224 ms - 2[0m
+[0mGET /api/guests [32m200[0m 860.257 ms - 2[0m
+[0mGET /api/bookings [36m304[0m 7.631 ms - -[0m
+[0mGET /api/guests [36m304[0m 11.480 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [32m200[0m 1224.830 ms - 115[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 20.179 ms - -[0m
+[0mGET /api/rooms [36m304[0m 5.794 ms - -[0m
+[0mGET /api/rooms [36m304[0m 9.687 ms - -[0m
+[0mPOST /api/rooms [32m201[0m 16.049 ms - 201[0m
+[0mGET /api/rooms [32m200[0m 32.003 ms - 203[0m
+[0mGET /api/guests [36m304[0m 12.038 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.928 ms - -[0m
+[0mPOST /api/guests [32m201[0m 11.825 ms - 202[0m
+[0mGET /api/guests [32m200[0m 11.236 ms - 204[0m
+[0mGET /api/bookings [36m304[0m 7.127 ms - -[0m
+[0mGET /api/bookings [36m304[0m 6.924 ms - -[0m
+[0mGET /api/bookings [36m304[0m 7.352 ms - -[0m
+[0mGET /api/rooms [36m304[0m 6.218 ms - -[0m
+[0mGET /api/rooms [36m304[0m 12.026 ms - -[0m
+[0mGET /api/guests [36m304[0m 11.480 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.512 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.958 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 4.894 ms - -[0m
+[0mGET /api/guests [36m304[0m 23.174 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.950 ms - -[0m
+[0mPOST /api/guests [32m201[0m 7.617 ms - 205[0m
+[0mGET /api/guests [32m200[0m 140.994 ms - 410[0m
+[0mPOST /api/guests [32m201[0m 6.546 ms - 200[0m
+[0mGET /api/guests [32m200[0m 9.833 ms - 611[0m
+[0mGET /api/rooms [36m304[0m 29.173 ms - -[0m
+[0mGET /api/guests [36m304[0m 33.066 ms - -[0m
+[0mGET /api/bookings [36m304[0m 31.478 ms - -[0m
+[0mGET /api/rooms [36m304[0m 26.103 ms - -[0m
+[0mGET /api/guests [36m304[0m 34.065 ms - -[0m
+[0mGET /api/bookings [36m304[0m 38.335 ms - -[0m
+[0mGET /api/bookings [36m304[0m 6.791 ms - -[0m
+[0mGET /api/bookings [36m304[0m 8.666 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/auth/me [36m304[0m 40.015 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 5.430 ms - -[0m
+[0mGET /api/bookings [36m304[0m 42.488 ms - -[0m
+[0mGET /api/bookings [36m304[0m 11.401 ms - -[0m
+[0mGET /api/rooms [36m304[0m 15.515 ms - -[0m
+[0mGET /api/rooms [36m304[0m 12.282 ms - -[0m
+[0mPOST /api/rooms [32m201[0m 42.699 ms - 202[0m
+[0mGET /api/rooms [32m200[0m 6.637 ms - 406[0m
+[0mGET /api/guests [36m304[0m 13.381 ms - -[0m
+[0mGET /api/guests [36m304[0m 8.612 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 10.379 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 3.880 ms - -[0m
+[0mGET /api/guests [36m304[0m 12.955 ms - -[0m
+[0mGET /api/guests [36m304[0m 5.482 ms - -[0m
+[0mGET /api/bookings [36m304[0m 8.816 ms - -[0m
+[0mGET /api/bookings [36m304[0m 8.883 ms - -[0m
+[0mGET /api/rooms [36m304[0m 18.598 ms - -[0m
+[0mGET /api/guests [36m304[0m 49.538 ms - -[0m
+[0mGET /api/bookings [36m304[0m 136.947 ms - -[0m
+[0mGET /api/rooms [36m304[0m 152.179 ms - -[0m
+[0mGET /api/guests [36m304[0m 15.676 ms - -[0m
+[0mGET /api/bookings [36m304[0m 66.339 ms - -[0m
+[0mPOST /api/bookings [32m201[0m 337.637 ms - 703[0m
+[0mGET /api/rooms [36m304[0m 25.741 ms - -[0m
+[0mGET /api/guests [36m304[0m 32.829 ms - -[0m
+[0mGET /api/bookings [32m200[0m 49.826 ms - 705[0m
+[0mGET /api/bookings [36m304[0m 19.269 ms - -[0m
+[0mGET /api/bookings [36m304[0m 23.491 ms - -[0m
+[0mGET /api/payments/booking/69fdba3e058c0610aa6477a4 [32m200[0m 15.683 ms - 2[0m
+[0mPOST /api/payments [32m201[0m 650.362 ms - 289[0m
+[0mGET /api/bookings [32m200[0m 27.720 ms - 702[0m
+[0mGET /api/payments/booking/69fdba3e058c0610aa6477a4 [32m200[0m 213.486 ms - 249[0m
+[0mGET /api/bookings [36m304[0m 16.050 ms - -[0m
+[0mGET /api/bookings [36m304[0m 20.900 ms - -[0m
+[0mGET /api/reports/guest-bill/69fdba3e058c0610aa6477a4 [32m200[0m 17.343 ms - 695[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 15.046 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.895 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.295 ms - -[0m
+[0mGET /api/rooms [36m304[0m 31.103 ms - -[0m
+[0mGET /api/guests [36m304[0m 45.791 ms - -[0m
+[0mGET /api/bookings [36m304[0m 73.770 ms - -[0m
+[0mGET /api/rooms [36m304[0m 40.127 ms - -[0m
+[0mGET /api/guests [36m304[0m 32.360 ms - -[0m
+[0mGET /api/bookings [36m304[0m 36.816 ms - -[0m
+[0mGET /api/bookings [36m304[0m 20.789 ms - -[0m
+[0mGET /api/bookings [36m304[0m 27.131 ms - -[0m
+[0mGET /api/payments/booking/69fdba3e058c0610aa6477a4 [36m304[0m 15.782 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.991 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.707 ms - -[0m
+[0mGET /api/rooms [36m304[0m 19.819 ms - -[0m
+[0mGET /api/rooms [36m304[0m 12.515 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.640 ms - -[0m
+[0mGET /api/guests [36m304[0m 10.495 ms - -[0m
+[0mGET /api/rooms [36m304[0m 15.686 ms - -[0m
+[0mGET /api/rooms [36m304[0m 18.020 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ enable debugging { debug: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ enable debugging { debug: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/auth/me [36m304[0m 55.599 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.452 ms - -[0m
+[0mGET /api/rooms [36m304[0m 19.462 ms - -[0m
+[0mGET /api/rooms [36m304[0m 11.436 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.069 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 13.948 ms - -[0m
+[0mGET /api/rooms [36m304[0m 12.314 ms - -[0m
+[0mGET /api/rooms [36m304[0m 6.784 ms - -[0m
+[0mGET /api/guests [36m304[0m 10.458 ms - -[0m
+[0mGET /api/guests [36m304[0m 14.885 ms - -[0m
+[0mGET /api/rooms [36m304[0m 9.081 ms - -[0m
+[0mGET /api/rooms [36m304[0m 66.133 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/auth/me [36m304[0m 152.294 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 25.658 ms - -[0m
+[0mGET /api/rooms [36m304[0m 44.749 ms - -[0m
+[0mGET /api/rooms [36m304[0m 8.256 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ override existing { override: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/auth/me [36m304[0m 50.232 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.830 ms - -[0m
+[0mGET /api/rooms [36m304[0m 24.248 ms - -[0m
+[0mGET /api/rooms [36m304[0m 17.456 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 5.824 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 6.521 ms - -[0m
+[0mGET /api/rooms [36m304[0m 9.232 ms - -[0m
+[0mGET /api/rooms [36m304[0m 10.473 ms - -[0m
+[0mPOST /api/rooms [31m500[0m 525.843 ms - 36[0m
+[0mGET /api/auth/me [36m304[0m 5.933 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 3.016 ms - -[0m
+[0mGET /api/rooms [36m304[0m 47.248 ms - -[0m
+[0mGET /api/rooms [36m304[0m 12.050 ms - -[0m
+[0mPOST /api/rooms [31m500[0m 163.315 ms - 36[0m
+[0mGET /api/guests [36m304[0m 15.096 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.553 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ suppress logs { quiet: true }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/rooms [36m304[0m 53.099 ms - -[0m
+[0mGET /api/rooms [36m304[0m 13.197 ms - -[0m
+[0mPOST /api/rooms [32m201[0m 52.495 ms - 204[0m
+[0mGET /api/rooms [32m200[0m 11.090 ms - 611[0m
+[0mGET /api/guests [36m304[0m 22.609 ms - -[0m
+[0mGET /api/rooms [36m304[0m 38.875 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 74.718 ms - -[0m
+[0mGET /api/rooms [36m304[0m 45.730 ms - -[0m
+[0mGET /api/guests [36m304[0m 83.611 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 14.744 ms - -[0m
+[0mGET /api/bookings [36m304[0m 144.758 ms - -[0m
+[0mGET /api/bookings [36m304[0m 9.143 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 52.854 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.606 ms - -[0m
+[0mGET /api/rooms [36m304[0m 22.239 ms - -[0m
+[0mGET /api/rooms [36m304[0m 13.727 ms - -[0m
+[0mGET /api/guests [36m304[0m 53.432 ms - -[0m
+[0mGET /api/bookings [36m304[0m 68.413 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.047 ms - -[0m
+[0mGET /api/bookings [36m304[0m 8.703 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 84.860 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 7.972 ms - -[0m
+[0mGET /api/rooms [36m304[0m 5.522 ms - -[0m
+[0mGET /api/rooms [36m304[0m 7.513 ms - -[0m
+[0mPOST /api/rooms [32m201[0m 12.925 ms - 201[0m
+[0mGET /api/rooms [32m200[0m 9.074 ms - 813[0m
+[0mGET /api/rooms [36m304[0m 12.797 ms - -[0m
+[0mGET /api/guests [36m304[0m 13.150 ms - -[0m
+[0mGET /api/bookings [36m304[0m 28.641 ms - -[0m
+[0mGET /api/rooms [36m304[0m 21.064 ms - -[0m
+[0mGET /api/guests [36m304[0m 24.955 ms - -[0m
+[0mGET /api/bookings [36m304[0m 24.780 ms - -[0m
+[0mGET /api/rooms [36m304[0m 27.226 ms - -[0m
+[0mGET /api/guests [36m304[0m 30.431 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 46.188 ms - -[0m
+[0mGET /api/bookings [36m304[0m 52.255 ms - -[0m
+[0mGET /api/rooms [36m304[0m 27.853 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 29.083 ms - -[0m
+[0mGET /api/bookings [36m304[0m 39.968 ms - -[0m
+[0mGET /api/guests [36m304[0m 63.734 ms - -[0m
+[0mGET /api/rooms [36m304[0m 27.583 ms - -[0m
+[0mGET /api/guests [36m304[0m 25.534 ms - -[0m
+[0mGET /api/bookings [36m304[0m 43.011 ms - -[0m
+[0mGET /api/rooms [36m304[0m 24.034 ms - -[0m
+[0mGET /api/guests [36m304[0m 22.349 ms - -[0m
+[0mGET /api/bookings [36m304[0m 18.192 ms - -[0m
+[0mGET /api/rooms [36m304[0m 5.918 ms - -[0m
+[0mGET /api/rooms [36m304[0m 6.182 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.555 ms - -[0m
+[0mGET /api/guests [36m304[0m 9.169 ms - -[0m
+[0mPOST /api/guests [33m400[0m 3.277 ms - 74[0m
+[0mGET /api/auth/me [36m304[0m 4.571 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.592 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.813 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.405 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.147 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.780 ms - -[0m
+[0mGET /api/guests [36m304[0m 5.151 ms - -[0m
+[0mGET /api/guests [36m304[0m 3.966 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+MongoDB connected successfully.
+Server is running on port 5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+MongoDB connected successfully.
+Server is running on port 5000
+[0mGET /api/auth/me [36m304[0m 43.327 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 5.802 ms - -[0m
+[0mGET /api/guests [36m304[0m 22.257 ms - -[0m
+[0mGET /api/guests [36m304[0m 11.906 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.642 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 4.989 ms - -[0m
+[0mGET /api/guests [36m304[0m 8.911 ms - -[0m
+[0mGET /api/guests [36m304[0m 5.304 ms - -[0m
+[0mPOST /api/guests [32m201[0m 136.544 ms - 190[0m
+[0mGET /api/guests [32m200[0m 6.346 ms - 802[0m
+[0mPOST /api/guests [32m201[0m 11.416 ms - 190[0m
+[0mGET /api/guests [32m200[0m 8.849 ms - 993[0m
+[0mGET /api/auth/me [36m304[0m 5.125 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 3.845 ms - -[0m
+[0mGET /api/guests [36m304[0m 7.465 ms - -[0m
+[0mGET /api/guests [36m304[0m 24.891 ms - -[0m
+[0mGET /api/rooms [36m304[0m 27.600 ms - -[0m
+[0mGET /api/guests [36m304[0m 28.720 ms - -[0m
+[0mGET /api/bookings [36m304[0m 57.812 ms - -[0m
+[0mGET /api/rooms [36m304[0m 27.203 ms - -[0m
+[0mGET /api/bookings [36m304[0m 26.442 ms - -[0m
+[0mGET /api/guests [36m304[0m 52.880 ms - -[0m
+[0mGET /api/guests [36m304[0m 10.130 ms - -[0m
+[0mGET /api/guests [36m304[0m 10.116 ms - -[0m
+[0mGET /api/rooms [36m304[0m 24.209 ms - -[0m
+[0mGET /api/guests [36m304[0m 29.693 ms - -[0m
+[0mGET /api/rooms [36m304[0m 33.262 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 48.939 ms - -[0m
+[0mGET /api/guests [36m304[0m 35.278 ms - -[0m
+[0mGET /api/bookings [36m304[0m 79.385 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 19.005 ms - -[0m
+[0mGET /api/bookings [36m304[0m 15.220 ms - -[0m
+[0mGET /api/bookings [36m304[0m 8.232 ms - -[0m
+[0mGET /api/bookings [36m304[0m 13.342 ms - -[0m
+[0mGET /api/reports/guest-bill/69fdba3e058c0610aa6477a4 [36m304[0m 16.217 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 6.182 ms - -[0m
+[0mGET /api/rooms [36m304[0m 7.084 ms - -[0m
+[0mGET /api/rooms [36m304[0m 6.253 ms - -[0m
+[0mPOST /api/rooms [32m201[0m 117.486 ms - 205[0m
+[0mGET /api/rooms [32m200[0m 5.758 ms - 1019[0m
+[0mGET /api/guests [36m304[0m 6.234 ms - -[0m
+[0mGET /api/guests [36m304[0m 6.610 ms - -[0m
+[0mPOST /api/guests [32m201[0m 9.409 ms - 188[0m
+[0mGET /api/guests [32m200[0m 8.101 ms - 1182[0m
+[0mGET /api/rooms [36m304[0m 14.770 ms - -[0m
+[0mGET /api/guests [36m304[0m 24.254 ms - -[0m
+[0mGET /api/bookings [36m304[0m 46.637 ms - -[0m
+[0mGET /api/rooms [36m304[0m 28.620 ms - -[0m
+[0mGET /api/guests [36m304[0m 28.781 ms - -[0m
+[0mGET /api/bookings [36m304[0m 20.244 ms - -[0m
+[0mPOST /api/bookings [32m201[0m 167.383 ms - 677[0m
+[0mGET /api/rooms [32m200[0m 8.360 ms - 1016[0m
+[0mGET /api/guests [36m304[0m 127.017 ms - -[0m
+[0mGET /api/bookings [32m200[0m 329.105 ms - 1380[0m
+[0mPOST /api/bookings [33m409[0m 12.802 ms - 61[0m
+[0mPUT /api/bookings/69fdba3e058c0610aa6477a4 [32m200[0m 538.915 ms - 703[0m
+[0mGET /api/rooms [36m304[0m 9.884 ms - -[0m
+[0mGET /api/guests [36m304[0m 10.457 ms - -[0m
+[0mGET /api/bookings [32m200[0m 16.510 ms - 1383[0m
+[0mGET /api/bookings [36m304[0m 20.966 ms - -[0m
+[0mGET /api/bookings [36m304[0m 27.135 ms - -[0m
+[0mGET /api/payments/booking/69fdf33f2d1b715fc9461ca0 [32m200[0m 21.786 ms - 2[0m
+[0mPOST /api/payments [32m201[0m 25.095 ms - 285[0m
+[0mGET /api/bookings [32m200[0m 30.383 ms - 1383[0m
+[0mGET /api/payments/booking/69fdf33f2d1b715fc9461ca0 [32m200[0m 9.928 ms - 242[0m
+[0mGET /api/bookings [36m304[0m 14.472 ms - -[0m
+[0mGET /api/bookings [36m304[0m 18.945 ms - -[0m
+[0mGET /api/reports/guest-bill/69fdf33f2d1b715fc9461ca0 [32m200[0m 18.269 ms - 646[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [32m200[0m 63.631 ms - 358[0m
+[0mGET /api/rooms [36m304[0m 25.097 ms - -[0m
+[0mGET /api/guests [36m304[0m 46.521 ms - -[0m
+[0mGET /api/bookings [36m304[0m 138.803 ms - -[0m
+[0mGET /api/rooms [36m304[0m 16.897 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 163.888 ms - -[0m
+[0mGET /api/guests [36m304[0m 70.824 ms - -[0m
+[0mGET /api/bookings [36m304[0m 133.576 ms - -[0m
+[0mGET /api/reports/daily-bookings?date=2026-05-08 [36m304[0m 12.698 ms - -[0m
